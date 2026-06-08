@@ -5,7 +5,7 @@ A professional dark-themed task manager built with HTML, CSS, and jQuery. No bui
 ## Live Demo
 
 > Deploy via GitHub Pages: `Settings → Pages → Branch: main → / (root)`  
-> Your app will be live at `https://<your-username>.github.io/<repo-name>/`
+> Your app will be live at `https://muhammadabdullahsaif49.github.io/Task-Management-System/`
 
 ## Features
 
@@ -29,8 +29,8 @@ A professional dark-themed task manager built with HTML, CSS, and jQuery. No bui
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/muhammadabdullahsaif49/Task-Management-System.git
+cd Task-Management-System
 # Open index.html in your browser — no install needed
 ```
 
@@ -45,7 +45,8 @@ cd <repo-name>
 
 ## Screenshots
 
-> Add a screenshot of your app here after deploying.
+<img width="757" height="410" alt="image" src="https://github.com/user-attachments/assets/509c0258-e3a3-4c4b-8c80-3164548ee87c" />
+
 
 ## License
 
